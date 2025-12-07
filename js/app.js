@@ -15,8 +15,8 @@ console.log("Здоров'я", health - 40);
 console.log("Енергія", energy - 80);
 
 const totalPrice = 265;
-const discount = 10;
-const discountedPrice = (totalPrice * discount) / 100;
+const discount = 0.1;
+const discountedPrice = totalPrice * discount;
 console.log(discountedPrice);
 
 const floatNumber = 12.78;
@@ -27,7 +27,7 @@ const parsedFloat = parseFloat(floatString);
 console.log(parsedFloat);
 
 const intString = "123";
-const parsedInt = parseFloat(intString);
+const parsedInt = parseInt(intString);
 console.log(parsedInt);
 
 const number = 10;
